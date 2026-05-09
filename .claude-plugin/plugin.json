@@ -1,0 +1,5 @@
+{
+  "name": "meta-autoresearch",
+  "version": "0.2.0",
+  "description": "Generate autonomous ML research scaffolds (CLAUDE.md, sub-agents, commands, pipeline scripts) from a project description. Supports optional Codex integration."
+}

@@ -1,0 +1,14 @@
+{
+    "name": "meta-autoresearch-market",
+    "owner": {
+        "name": "triloon"
+    },
+    "plugins": [
+        {
+            "name": "meta-autoresearch",
+            "source": "./",
+            "description": "Generate autonomous ML research scaffolds.",
+            "version": "0.2.0"
+        }
+    ]
+}
